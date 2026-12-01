@@ -2,6 +2,8 @@
 
 ### A self-similar equation for the morphogenetic reproducibility of *C. elegans*
 
+[![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+
 > Waddington's canalization landscape, made quantitative: mother–daughter positional noise is suppressed by negative feedback that acts through cell migration velocity, and the resulting velocity oscillations follow a one-parameter self-similar equation whose parameter is the golden ratio conjugate, **φ = 0.618**.
 
 This repository holds the single-cell spatiotemporal data and the complete R analysis code for the study *"A self-similar equation for the morphogenetic reproducibility of C. elegans"*. It tracks **2,039 embryos** — wild type, environmentally perturbed and single-gene RNAi knockdown — from the 4-cell to the 350-cell stage, and contains everything needed to reproduce the parameter estimates, the figures and the gene-discovery analysis.
@@ -257,7 +259,13 @@ A revised manuscript, *A self-similar equation for the morphogenetic reproducibi
 
 Jianguo Wang and Long Xiao contributed equally to this work.
 
-**Licence.** The preprint is released under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). No separate licence has been assigned to the data and code in this repository yet; please contact the corresponding authors before redistributing or reusing them.
+**Licence.** This repository — the data, the analysis code and the documentation — is released under the [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International licence (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/), the same licence the preprint carries. The full legal text is in [`LICENSE`](LICENSE).
+
+You may copy and redistribute the material in any medium or format for non-commercial purposes. Please give appropriate credit, provide a link to the licence, and indicate if changes were made — noting that the NoDerivatives term does not permit distributing material that has been modified. Commercial use is not permitted.
+
+**Suggested attribution**
+
+> Wang, J., Xiao, L., Yang, M., Yao, Z., Deng, S., Du, Z., & He, X. (2026). *canalizationENV* [Data and code]. Licensed under CC BY-NC-ND 4.0. https://doi.org/10.65215/ltspreprints.2026.04.04.000174
 
 ## Funding and declarations
 
